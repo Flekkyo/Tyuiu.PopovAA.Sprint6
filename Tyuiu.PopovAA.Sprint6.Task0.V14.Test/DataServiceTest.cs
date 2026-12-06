@@ -13,4 +13,4 @@ namespace Tyuiu.PopovAA.Sprint6.Task0.V14.Test
             Assert.AreEqual(0.444, res);
         }
     }
-}
+} 

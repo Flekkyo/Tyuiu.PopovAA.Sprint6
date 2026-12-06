@@ -35,4 +35,4 @@ namespace Tyuiu.PopovAA.Sprint6.Task0.V14
             MessageBox.Show("Таск 0 выполнил студент группы ПИНб-26-1 Попов Артем Андреевич");
         }
     }
-}
+} 

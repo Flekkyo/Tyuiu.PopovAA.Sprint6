@@ -9,4 +9,4 @@ namespace Tyuiu.PopovAA.Sprint6.Task0.V14.Lib
             return Math.Round(res, 3);
         }
     }
-}
+} 
