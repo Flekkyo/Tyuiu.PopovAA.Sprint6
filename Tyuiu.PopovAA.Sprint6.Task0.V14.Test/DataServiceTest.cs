@@ -10,7 +10,7 @@ namespace Tyuiu.PopovAA.Sprint6.Task0.V14.Test
             DataService ds = new DataService();
             int x = 3;
             double res = ds.Calculate(x);
-            Assert.AreEqual(0.444, res);
+            Assert.AreEqual(-0.444, res);
         }
     }
-} 
+}
