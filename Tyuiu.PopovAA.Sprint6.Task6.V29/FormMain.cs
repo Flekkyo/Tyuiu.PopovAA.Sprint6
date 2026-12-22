@@ -30,7 +30,7 @@ namespace Tyuiu.PopovAA.Sprint6.Task6.V29
             openFilePath = openFileDialogTask.FileName;
             textBoxLoadFromFile.Text = File.ReadAllText(openFilePath);
             groupBoxInput.Text = groupBoxOutPutData.Text + " " + openFileDialogTask.FileName;
-            buttonDone.Enabled = true;
+            buttonDone.Enabled = true; 
         }
     }
 }

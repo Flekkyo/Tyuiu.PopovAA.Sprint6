@@ -19,7 +19,7 @@ namespace Tyuiu.PopovAA.Sprint6.Task6.V29.Lib
 
                     foreach (string word in words)
                     {
-                        if (word.ToLower().Contains(searchLetter))
+                        if (word.Contains(searchLetter))
                         {
                             resStr = resStr + " " + word;
                         }
