@@ -1,4 +1,4 @@
-using Tyuiu.PopovAA.Sprint6.Task7.V2.Lib;
+using Tyuiu.PopovAA.Sprint6.Task7.V2.Lib; 
 namespace Tyuiu.PopovAA.Sprint6.Task7.V2
 {
     public partial class FormMain : Form
@@ -6,6 +6,9 @@ namespace Tyuiu.PopovAA.Sprint6.Task7.V2
         public FormMain()
         {
             InitializeComponent();
+
+            this.Resize += FormMain_Resize;
+            FormMain_Resize(this, EventArgs.Empty);
 
             openFileDialogTask.Filter = "Значения, разделённые запятыми(*.csv)|*.csv|Все файлы(*.*)|*.*";
             saveFileDialogMatrix.Filter = "Значения, разделённые запятыми(*.csv)|*.csv|Все файлы(*.*)|*.*";
@@ -103,6 +106,39 @@ namespace Tyuiu.PopovAA.Sprint6.Task7.V2
                 File.AppendAllText(path, str + Environment.NewLine);
                 str = "";
             }
+        }
+
+
+        private void FormMain_Resize(object sender, EventArgs e)
+        {
+            int margin = 20;
+            int distance = 10;
+
+            int top = panelLeft.Top;
+
+            int totalWidth = this.ClientSize.Width - margin * 2 - distance;
+            int totalHeight = this.ClientSize.Height - top - margin;
+
+            if (totalWidth <= 0 || totalHeight <= 0)
+            {
+                return;
+            }
+
+            int panelWidth = totalWidth / 2;
+
+            panelLeft.SetBounds(
+                margin,
+                top,
+                panelWidth,
+                totalHeight
+            );
+
+            panelRight.SetBounds(
+                margin + panelWidth + distance,
+                top,
+                totalWidth - panelWidth,
+                totalHeight
+            );
         }
 
 

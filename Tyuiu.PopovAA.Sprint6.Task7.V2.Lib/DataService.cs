@@ -1,4 +1,4 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint6;
+﻿using tyuiu.cources.programming.interfaces.Sprint6; 
 using System.IO;
 namespace Tyuiu.PopovAA.Sprint6.Task7.V2.Lib
 {
@@ -23,8 +23,8 @@ namespace Tyuiu.PopovAA.Sprint6.Task7.V2.Lib
                 }
             }
 
-            int rows = matrix.GetUpperBound(0) + 1;
-            int columns = matrix.Length / rows;
+            int rows = matrix.GetLength(0);
+            int columns = matrix.GetLength(1);
 
             int xRow = 1;
 
